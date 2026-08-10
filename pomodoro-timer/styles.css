@@ -1,0 +1,131 @@
+:root {
+  color-scheme: dark;
+  --bg: #111827;
+  --card: #1f2937;
+  --accent: #f97316;
+  --accent-soft: #fdba74;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--bg), #0f172a);
+  color: var(--text);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.app-shell {
+  width: min(100%, 480px);
+}
+
+.timer-card {
+  background: rgba(31, 41, 55, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.mode-switcher {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.3rem;
+}
+
+.mode-btn,
+.controls button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.mode-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: white;
+}
+
+.mode-btn:hover,
+.controls button:hover {
+  transform: translateY(-1px);
+}
+
+.timer-display {
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
+  font-weight: 800;
+  margin: 0.4rem 0 0.3rem;
+  letter-spacing: 0.08em;
+}
+
+.timer-label {
+  color: var(--accent-soft);
+  font-size: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.controls button:not(.primary) {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+}
+
+.status-box {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  color: var(--muted);
+}
+
+.status-box p {
+  margin: 0.3rem 0;
+}
+
+@media (max-width: 480px) {
+  .timer-card {
+    padding: 1.4rem;
+  }
+
+  .mode-switcher {
+    flex-wrap: wrap;
+  }
+}

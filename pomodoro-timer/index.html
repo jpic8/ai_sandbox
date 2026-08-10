@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="timer-card" aria-labelledby="timer-title">
+        <h1 id="timer-title">Pomodoro Timer</h1>
+        <p class="subtitle">Stay focused, take meaningful breaks.</p>
+
+        <div class="mode-switcher" role="tablist" aria-label="Timer modes">
+          <button class="mode-btn active" data-mode="focus">Focus</button>
+          <button class="mode-btn" data-mode="shortBreak">Short Break</button>
+          <button class="mode-btn" data-mode="longBreak">Long Break</button>
+        </div>
+
+        <div class="timer-display" id="timer-display">25:00</div>
+        <div class="timer-label" id="timer-label">Focus Session</div>
+
+        <div class="controls">
+          <button id="start-btn" class="primary">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+        <div class="status-box">
+          <p><strong>Completed pomodoros:</strong> <span id="completed-count">0</span></p>
+          <p id="status-message">A fresh focus session is ready.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
